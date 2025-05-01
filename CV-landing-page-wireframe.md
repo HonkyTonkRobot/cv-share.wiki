@@ -1,1 +1,3 @@
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/oJz6blVQ4CFyin4J5dkRQu/CV-download?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+[Figma link](https://www.figma.com/proto/oJz6blVQ4CFyin4J5dkRQu/CV-download?node-id=0-1&t=z0TmlL8D01JHeMYW-1)
+
+use <kbd>left arrow</kbd> and <kbd>right arrow</kbd> to navigate figma frames
